@@ -5,9 +5,10 @@ def fib(n):
         return 1
 
     else:
-        return fib(n-1)+fib(n-2)
+        return fib(n-1)+fib(n-2)                 #RECURSSIVE FUNCTION
 
 a=int(input('Enter the number to find it\'s fibbinoccinumber:'))
 result=fib(a)
 
 print(f'The fibonicci number of {a} is:',result)
+
